@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__6b064afe-6a9f-4036-8629-f46ef81b363d__show_generations",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(node -e ' *)"
+    ]
+  }
+}

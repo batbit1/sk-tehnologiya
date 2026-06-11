@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>СК Технология — Террасы, навесы и зоны отдыха под ключ</title>
+  <meta name="description" content="СК Технология — архитектурное бюро открытых пространств. Проектируем и строим премиальные террасы, веранды, беседки, навесы и зоны отдыха под ключ." />
+  <meta property="og:title" content="СК Технология — Архитектура открытых пространств" />
+  <meta property="og:description" content="Премиальные террасы, навесы и зоны отдыха под ключ. Авторский проект, премиальные материалы, монтаж под ключ." />
+  <meta property="og:image" content="assets/img/hero-fallback.webp" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#F5F5F5" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2314130F'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' fill='%239C7B4E' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <!-- ============================ PRELOADER ============================ -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <span class="preloader__name">СК Технология</span>
+      <span class="preloader__bar"><span class="preloader__fill"></span></span>
+    </div>
+  </div>
+
+  <!-- ============================ 1. HEADER ============================ -->
+  <header class="header" id="header">
+    <div class="container header__row">
+      <a href="#top" class="brand" aria-label="СК Технология — на главную">
+        <span class="brand__name">СК Технология</span>
+        <span class="brand__tag">Архитектура открытых пространств</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#directions">Направления</a>
+        <a href="#materials">Материалы</a>
+        <a href="#projects">Проекты</a>
+        <a href="#process">Этапы</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+      <div class="header__cta">
+        <a href="#contact" class="btn btn--solid">Обсудить проект <span class="arrow">→</span></a>
+        <button class="burger" id="burger" aria-label="Меню" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <nav aria-label="Мобильная навигация">
+      <a href="#directions" class="mm-link">Направления</a>
+      <a href="#materials" class="mm-link">Материалы</a>
+      <a href="#projects" class="mm-link">Проекты</a>
+      <a href="#process" class="mm-link">Этапы</a>
+      <a href="#faq" class="mm-link">Вопросы</a>
+      <a href="#contact" class="mm-link">Обсудить проект</a>
+    </nav>
+  </div>
+
+  <span id="top"></span>
+
+  <!-- ============================ 2. HERO ============================ -->
+  <section class="hero" id="hero">
+    <div class="hero__media">
+      <video id="heroVideo" autoplay muted loop playsinline poster="assets/img/hero-fallback.webp">
+        <source src="hero-video/hero.mp4" type="video/mp4" />
+        <img src="assets/img/hero-fallback.webp" alt="Премиальная терраса с видом на озеро" />
+      </video>
+    </div>
+    <div class="hero__scrim"></div>
+
+    <div class="hero__meta">
+      <div class="m"><b>14</b> лет в архитектуре отдыха</div>
+      <div class="m"><b>320+</b> реализованных пространств</div>
+    </div>
+
+    <div class="hero__inner">
+      <div class="container">
+        <span class="eyebrow hero__eyebrow" data-reveal>Террасы · Навесы · Зоны отдыха под ключ</span>
+        <h1 class="hero__title" data-split>Пространство, в&nbsp;котором хочется <em>остаться</em></h1>
+        <div class="hero__bottom">
+          <p class="hero__sub" data-reveal>Проектируем и строим открытые пространства уровня частной архитектуры — от первой линии до последнего шва.</p>
+          <a href="#directions" class="btn btn--solid btn--lg" data-reveal>Смотреть направления <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-cue"><span>Листайте</span><span class="bar"></span></div>
+  </section>
+
+  <!-- ====================== 3. MARQUEE УСЛУГ ====================== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track" id="marquee">
+      <span class="marquee__item">Террасы</span><span class="marquee__dot"></span>
+      <span class="marquee__item">Веранды</span><span class="marquee__dot"></span>
+      <span class="marquee__item">Беседки</span><span class="marquee__dot"></span>
+      <span class="marquee__item">Навесы</span><span class="marquee__dot"></span>
+      <span class="marquee__item">Входные группы</span><span class="marquee__dot"></span>
+      <span class="marquee__item">Зоны отдыха</span><span class="marquee__dot"></span>
+    </div>
+  </div>
+
+  <!-- ================ 4. АРХИТЕКТУРА ВАШЕГО КОМФОРТА ================ -->
+  <section class="section comfort" id="about">
+    <div class="container">
+      <div class="comfort__grid">
+        <div class="comfort__main">
+          <span class="eyebrow" data-reveal>Архитектура вашего комфорта</span>
+          <p class="comfort__statement" data-split style="margin-top:1.5rem">
+            Мы не строим конструкции&nbsp;— мы создаём <em>сценарии жизни</em> на открытом воздухе, в которых архитектура, свет и материал работают как единое целое.
+          </p>
+        </div>
+        <div class="comfort__aside" data-reveal>
+          <img loading="lazy" decoding="async" src="assets/img/terrace-furniture.webp" alt="Премиальная мебель на террасе в вечернем свете" style="border-radius:2px" data-parallax data-speed="0.06" />
+          <p>Каждый проект начинается с участка и образа жизни заказчика. Мы продумываем геометрию, инсоляцию, виды и инженерию ещё до первого чертежа — чтобы готовое пространство выглядело так, будто оно существовало здесь всегда.</p>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat" data-reveal>
+          <div class="stat__num" data-count="14">0</div>
+          <div class="stat__label">лет практики</div>
+        </div>
+        <div class="stat" data-reveal>
+          <div class="stat__num" data-count="320"><span class="unit">+</span></div>
+          <div class="stat__label">объектов под ключ</div>
+        </div>
+        <div class="stat" data-reveal>
+          <div class="stat__num" data-count="48"><span class="unit">тыс. м²</span></div>
+          <div class="stat__label">спроектировано</div>
+        </div>
+        <div class="stat" data-reveal>
+          <div class="stat__num" data-count="7"><span class="unit">лет</span></div>
+          <div class="stat__label">гарантия на конструкции</div>
+        </div>
+      </div>
+
+      <div class="comfort__wide" data-reveal>
+        <img loading="lazy" decoding="async" src="assets/img/terrace-lake.webp" alt="Терраса с панорамным видом на озеро" data-parallax data-speed="0.1" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 5. НАШИ НАПРАВЛЕНИЯ ===================== -->
+  <section class="section section--warm dir" id="directions">
+    <div class="container">
+      <div class="dir__head">
+        <div class="section-head">
+          <span class="eyebrow" data-reveal>Наши направления</span>
+          <h2 class="h-xl" data-split style="margin-top:1rem">Шесть форматов <em>открытой жизни</em></h2>
+        </div>
+        <p class="lede" data-reveal style="max-width:34ch">От уединённой террасы до полноценного садового павильона — каждый формат проектируется в едином материальном языке.</p>
+      </div>
+
+      <div class="dir__grid">
+        <a href="#contact" class="dir-card" data-reveal>
+          <div class="dir-card__media"><img loading="lazy" decoding="async" src="assets/img/terrace-corner.webp" alt="Угловая терраса, встроенная в архитектуру дома" /></div>
+          <div class="dir-card__body">
+            <div><div class="dir-card__title">Террасы</div></div>
+            <span class="dir-card__plus">→</span>
+          </div>
+        </a>
+        <a href="#contact" class="dir-card" data-reveal>
+          <div class="dir-card__media"><img loading="lazy" decoding="async" src="assets/img/veranda-glazed.webp" alt="Остеклённая веранда с панорамным остеклением" /></div>
+          <div class="dir-card__body">
+            <div><div class="dir-card__title">Веранды</div></div>
+            <span class="dir-card__plus">→</span>
+          </div>
+        </a>
+        <a href="#contact" class="dir-card" data-reveal>
+          <div class="dir-card__media"><img loading="lazy" decoding="async" src="assets/img/gazebo-dining.webp" alt="Садовая беседка с обеденной зоной" /></div>
+          <div class="dir-card__body">
+            <div><div class="dir-card__title">Беседки</div></div>
+            <span class="dir-card__plus">→</span>
+          </div>
+        </a>
+        <a href="#contact" class="dir-card" data-reveal>
+          <div class="dir-card__media"><img src="assets/img/carport.webp" alt="Навес-карпорт из чёрного алюминия" loading="lazy" /></div>
+          <div class="dir-card__body">
+            <div><div class="dir-card__title">Навесы</div></div>
+            <span class="dir-card__plus">→</span>
+          </div>
+        </a>
+        <a href="#contact" class="dir-card" data-reveal>
+          <div class="dir-card__media"><img src="assets/img/entrance-group.webp" alt="Входная группа с навесом и архитектурным светом" loading="lazy" /></div>
+          <div class="dir-card__body">
+            <div><div class="dir-card__title">Входные группы</div></div>
+            <span class="dir-card__plus">→</span>
+          </div>
+        </a>
+        <a href="#contact" class="dir-card" data-reveal>
+          <div class="dir-card__media"><img src="assets/img/lounge-firepit.webp" alt="Лаунж-зона отдыха с костровой чашей" loading="lazy" /></div>
+          <div class="dir-card__body">
+            <div><div class="dir-card__title">Зоны отдыха</div></div>
+            <span class="dir-card__plus">→</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 6. МАТЕРИАЛЫ ===================== -->
+  <section class="section mat" id="materials">
+    <div class="container">
+      <div class="dir__head">
+        <div class="section-head">
+          <span class="eyebrow" data-reveal>Материалы</span>
+          <h2 class="h-xl" data-split style="margin-top:1rem">Честные материалы <em>премиум-класса</em></h2>
+        </div>
+        <p class="lede" data-reveal style="max-width:36ch">Чёрный алюминий и термодревесина — основа нашего визуального языка. Мы используем только то, что достойно служить десятилетиями.</p>
+      </div>
+
+      <div class="mat__grid">
+        <article class="mat-card" data-reveal>
+          <div class="mat-card__media"><img loading="lazy" decoding="async" src="assets/img/material-thermowood.webp" alt="Термодревесина крупным планом" /></div>
+          <div class="mat-card__body">
+            <span class="mat-card__no">Дерево</span>
+            <h3 class="mat-card__title">Термодревесина</h3>
+            <p class="mat-card__text">Глубокая термообработка делает дерево стабильным и устойчивым к влаге и солнцу, сохраняя тёплую благородную текстуру.</p>
+          </div>
+        </article>
+        <article class="mat-card" data-reveal>
+          <div class="mat-card__media"><img loading="lazy" decoding="async" src="assets/img/material-steel.webp" alt="Чёрный порошковый стальной профиль" /></div>
+          <div class="mat-card__body">
+            <span class="mat-card__no">Металл</span>
+            <h3 class="mat-card__title">Алюминий и сталь</h3>
+            <p class="mat-card__text">Несущие профили с порошковой окраской в матовый графит. Точная геометрия, скрытый крепёж, чистые линии.</p>
+          </div>
+        </article>
+        <article class="mat-card" data-reveal>
+          <div class="mat-card__media"><img loading="lazy" decoding="async" src="assets/img/material-wpc.webp" alt="Композитная террасная доска WPC" /></div>
+          <div class="mat-card__body">
+            <span class="mat-card__no">Настил</span>
+            <h3 class="mat-card__title">Композит WPC</h3>
+            <p class="mat-card__text">Террасная доска, которой не страшны вода, мороз и нагрузка. Внешний вид дерева без сезонного ухода.</p>
+          </div>
+        </article>
+        <article class="mat-card" data-reveal>
+          <div class="mat-card__media"><img loading="lazy" decoding="async" src="assets/img/material-glass.webp" alt="Архитектурное стекло" /></div>
+          <div class="mat-card__body">
+            <span class="mat-card__no">Светопрозрачность</span>
+            <h3 class="mat-card__title">Архитектурное стекло</h3>
+            <p class="mat-card__text">Закалённый триплекс и панорамные системы остекления для веранд и павильонов без видимых рамок.</p>
+          </div>
+        </article>
+        <article class="mat-card" data-reveal>
+          <div class="mat-card__media"><img loading="lazy" decoding="async" src="assets/img/material-polycarbonate.webp" alt="Монолитный поликарбонат для кровли" /></div>
+          <div class="mat-card__body">
+            <span class="mat-card__no">Кровля</span>
+            <h3 class="mat-card__title">Монолитный поликарбонат</h3>
+            <p class="mat-card__text">Лёгкая прочная кровля с мягким рассеиванием света — для навесов и перекрытий любой формы.</p>
+          </div>
+        </article>
+        <article class="mat-card" data-reveal>
+          <div class="mat-card__media"><img loading="lazy" decoding="async" src="assets/img/detail-joint.webp" alt="Премиальный узел соединения алюминия и дерева" /></div>
+          <div class="mat-card__body">
+            <span class="mat-card__no">Инженерия</span>
+            <h3 class="mat-card__title">Узлы и детали</h3>
+            <p class="mat-card__text">Точное столярно-слесарное соединение материалов — там, где скрыта настоящая премиальность.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 8. РЕАЛИЗОВАННЫЕ ПРОЕКТЫ ===================== -->
+  <section class="section section--warm proj" id="projects">
+    <div class="container">
+      <div class="proj__head">
+        <div class="section-head">
+          <span class="eyebrow" data-reveal>Реализованные проекты</span>
+          <h2 class="h-xl" data-split style="margin-top:1rem">Избранные <em>пространства</em></h2>
+        </div>
+        <p class="lede" data-reveal style="max-width:30ch">Несколько объектов, в которых архитектура и природа стали одним целым.</p>
+      </div>
+
+      <div class="proj__grid">
+        <a href="#contact" class="proj-item" data-reveal>
+          <div class="proj-item__media"><img loading="lazy" decoding="async" src="assets/img/portfolio-courtyard.webp" alt="Резиденция с перголой и лаунж-зоной" /></div>
+          <div class="proj-item__meta">
+            <div>
+              <div class="proj-item__title">Резиденция «Тихий двор»</div>
+              <div class="proj-item__sub">Пергола, лаунж, каменная мостовая</div>
+            </div>
+            <span class="proj-item__loc">2025 · 280 м²</span>
+          </div>
+        </a>
+        <a href="#contact" class="proj-item" data-reveal>
+          <div class="proj-item__media"><img loading="lazy" decoding="async" src="assets/img/terrace-pool.webp" alt="Терраса у бассейна в резорт-стиле" /></div>
+          <div class="proj-item__meta">
+            <div>
+              <div class="proj-item__title">Резиденция «У воды»</div>
+              <div class="proj-item__sub">Терраса с перголой у бассейна</div>
+            </div>
+            <span class="proj-item__loc">2025 · 210 м²</span>
+          </div>
+        </a>
+        <a href="#contact" class="proj-item" data-reveal>
+          <div class="proj-item__media"><img loading="lazy" decoding="async" src="assets/img/gazebo-glass-forest.webp" alt="Стеклянный павильон у леса" /></div>
+          <div class="proj-item__meta">
+            <div>
+              <div class="proj-item__title">Павильон «Лес»</div>
+              <div class="proj-item__sub">Стеклянная беседка с панорамой</div>
+            </div>
+            <span class="proj-item__loc">2024 · 64 м²</span>
+          </div>
+        </a>
+        <a href="#contact" class="proj-item" data-reveal>
+          <div class="proj-item__media"><img loading="lazy" decoding="async" src="assets/img/terrace-night.webp" alt="Терраса с архитектурной подсветкой вечером" /></div>
+          <div class="proj-item__meta">
+            <div>
+              <div class="proj-item__title">Резиденция «Вечер»</div>
+              <div class="proj-item__sub">Терраса с архитектурным светом</div>
+            </div>
+            <span class="proj-item__loc">2024 · 190 м²</span>
+          </div>
+        </a>
+        <a href="#contact" class="proj-item" data-reveal>
+          <div class="proj-item__media"><img loading="lazy" decoding="async" src="assets/img/veranda-glass.webp" alt="Панорамная стеклянная веранда" /></div>
+          <div class="proj-item__meta">
+            <div>
+              <div class="proj-item__title">Дом «Панорама»</div>
+              <div class="proj-item__sub">Панорамная веранда у дома</div>
+            </div>
+            <span class="proj-item__loc">2024 · 120 м²</span>
+          </div>
+        </a>
+        <a href="#contact" class="proj-item" data-reveal>
+          <div class="proj-item__media"><img loading="lazy" decoding="async" src="assets/img/aerial-estate.webp" alt="Загородное поместье — вид с высоты" /></div>
+          <div class="proj-item__meta">
+            <div>
+              <div class="proj-item__title">Поместье «Озеро»</div>
+              <div class="proj-item__sub">Комплекс открытых пространств</div>
+            </div>
+            <span class="proj-item__loc">2023 · 540 м²</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 9. ЭТАПЫ РАБОТЫ ===================== -->
+  <section class="section process" id="process">
+    <div class="container">
+      <div class="dir__head">
+        <div class="section-head">
+          <span class="eyebrow" data-reveal>Этапы работы</span>
+          <h2 class="h-xl" data-split style="margin-top:1rem">Путь от идеи <em>до ключа</em></h2>
+        </div>
+        <p class="lede" data-reveal style="max-width:34ch">Прозрачный процесс из шести этапов. Вы видите результат на каждом шаге.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step" data-reveal>
+          <div class="step__no">01</div>
+          <div class="step__body">
+            <h3 class="step__title">Заявка и консультация</h3>
+            <p class="step__text">Обсуждаем задачу, формат, ориентир по бюджету и срокам. Отвечаем на вопросы и фиксируем пожелания.</p>
+          </div>
+        </div>
+        <div class="step" data-reveal>
+          <div class="step__no">02</div>
+          <div class="step__body">
+            <h3 class="step__title">Выезд и замер</h3>
+            <p class="step__text">Архитектор приезжает на участок, изучает рельеф, инсоляцию и виды, делает точные обмеры.</p>
+          </div>
+        </div>
+        <div class="step" data-reveal>
+          <div class="step__no">03</div>
+          <div class="step__body">
+            <h3 class="step__title">Проект и визуализация</h3>
+            <p class="step__text">Готовим архитектурную концепцию и фотореалистичную 3D-визуализацию будущего пространства.</p>
+          </div>
+        </div>
+        <div class="step" data-reveal>
+          <div class="step__no">04</div>
+          <div class="step__body">
+            <h3 class="step__title">Смета и договор</h3>
+            <p class="step__text">Фиксируем материалы, объём работ, стоимость и сроки. Прозрачная смета без скрытых позиций.</p>
+          </div>
+        </div>
+        <div class="step" data-reveal>
+          <div class="step__no">05</div>
+          <div class="step__body">
+            <h3 class="step__title">Производство и монтаж</h3>
+            <p class="step__text">Изготавливаем конструкции на собственном производстве и монтируем с авторским надзором.</p>
+          </div>
+        </div>
+        <div class="step" data-reveal>
+          <div class="step__no">06</div>
+          <div class="step__body">
+            <h3 class="step__title">Сдача под ключ</h3>
+            <p class="step__text">Передаём готовое пространство, проводим финальную приёмку и оформляем гарантию на конструкции.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 10. ПРЕИМУЩЕСТВА ===================== -->
+  <section class="section section--warm adv" id="advantages">
+    <div class="container">
+      <div class="dir__head">
+        <div class="section-head">
+          <span class="eyebrow" data-reveal>Преимущества</span>
+          <h2 class="h-xl" data-split style="margin-top:1rem">Почему <em>СК Технология</em></h2>
+        </div>
+        <p class="lede" data-reveal style="max-width:34ch">Мы отвечаем за результат целиком — от первой линии эскиза до последнего шва на объекте.</p>
+      </div>
+
+      <div class="adv__grid">
+        <article class="adv-card" data-reveal>
+          <div class="adv-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 21V8l9-5 9 5v13"/><path d="M3 21h18M9 21v-6h6v6"/></svg></div>
+          <h3 class="adv-card__title">Архитектурный подход</h3>
+          <p class="adv-card__text">Не типовые конструкции, а авторский проект под ваш участок, дом и образ жизни.</p>
+        </article>
+        <article class="adv-card" data-reveal>
+          <div class="adv-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3l8 4v5c0 5-3.5 7.5-8 9-4.5-1.5-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h3 class="adv-card__title">Гарантия 7 лет</h3>
+          <p class="adv-card__text">Отвечаем за конструкции и материалы. Используем только проверенные премиальные решения.</p>
+        </article>
+        <article class="adv-card" data-reveal>
+          <div class="adv-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M3 9h18M8 4v5"/></svg></div>
+          <h3 class="adv-card__title">Под ключ</h3>
+          <p class="adv-card__text">Проект, производство, монтаж, инженерия и свет — в одних руках, без подрядчиков-посредников.</p>
+        </article>
+        <article class="adv-card" data-reveal>
+          <div class="adv-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+          <h3 class="adv-card__title">Точные сроки</h3>
+          <p class="adv-card__text">Фиксируем сроки в договоре. Собственное производство исключает зависимость от поставщиков.</p>
+        </article>
+        <article class="adv-card" data-reveal>
+          <div class="adv-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M19 5l-3 3M8 16l-3 3"/><circle cx="12" cy="12" r="3"/></svg></div>
+          <h3 class="adv-card__title">Свет и инженерия</h3>
+          <p class="adv-card__text">Закладываем сценарии освещения, электрику и водоотведение ещё на этапе проекта.</p>
+        </article>
+        <article class="adv-card" data-reveal>
+          <div class="adv-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3l2.5 5 5.5.8-4 3.9 1 5.5L12 16l-5 2.7 1-5.5-4-3.9 5.5-.8z"/></svg></div>
+          <h3 class="adv-card__title">Авторский надзор</h3>
+          <p class="adv-card__text">Архитектор сопровождает объект до сдачи — результат соответствует проекту до миллиметра.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 11. FAQ ===================== -->
+  <section class="section faq" id="faq">
+    <div class="container">
+      <div class="faq__grid">
+        <div class="faq__intro">
+          <span class="eyebrow" data-reveal>Вопросы и ответы</span>
+          <h2 class="h-lg" data-split style="margin-top:1rem">Коротко <em>о главном</em></h2>
+          <p class="text-muted" data-reveal style="margin-top:1.5rem;max-width:32ch">Не нашли ответ? Напишите нам — ответим в течение рабочего дня.</p>
+        </div>
+
+        <div class="faq-list" data-reveal>
+          <div class="faq-item">
+            <button class="faq-q"><span class="faq-q__text">Сколько стоит терраса под ключ?</span><span class="faq-q__icon"></span></button>
+            <div class="faq-a"><div class="faq-a__inner">Стоимость зависит от площади, материалов и сложности конструкции. После выезда и замера вы получаете прозрачную смету без скрытых позиций. Ориентир по бюджету мы называем уже на первой консультации.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q"><span class="faq-q__text">Сколько времени занимает проект?</span><span class="faq-q__icon"></span></button>
+            <div class="faq-a"><div class="faq-a__inner">Проектирование и визуализация — от 1 до 3 недель. Производство и монтаж — от 3 до 8 недель в зависимости от формата. Точные сроки фиксируются в договоре.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q"><span class="faq-q__text">Вы работаете только с премиальными объектами?</span><span class="faq-q__icon"></span></button>
+            <div class="faq-a"><div class="faq-a__inner">Мы работаем с проектами, где важны архитектура, материал и долговечность. Формат может быть любым — от компактной террасы до комплекса открытых пространств.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q"><span class="faq-q__text">Можно ли вписать проект в уже готовый дом?</span><span class="faq-q__icon"></span></button>
+            <div class="faq-a"><div class="faq-a__inner">Да. Мы проектируем открытые пространства как для строящихся, так и для готовых домов, аккуратно интегрируясь в существующую архитектуру и ландшафт.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q"><span class="faq-q__text">Что входит в работу «под ключ»?</span><span class="faq-q__icon"></span></button>
+            <div class="faq-a"><div class="faq-a__inner">Архитектурный проект, 3D-визуализация, изготовление конструкций, монтаж, инженерия, освещение и финальная приёмка. Вам не нужно искать дополнительных подрядчиков.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q"><span class="faq-q__text">Какая гарантия на конструкции?</span><span class="faq-q__icon"></span></button>
+            <div class="faq-a"><div class="faq-a__inner">Гарантия на несущие конструкции — до 7 лет. Мы используем материалы, рассчитанные на десятилетия эксплуатации в открытой среде.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 12. ФОРМА ЗАЯВКИ ===================== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="contact__grid">
+        <div class="contact__intro">
+          <span class="eyebrow" data-reveal>Заявка на проект</span>
+          <h2 class="contact__title" data-split style="margin-top:1.2rem">Давайте обсудим <em>ваше пространство</em></h2>
+          <p class="contact__lede" data-reveal>Оставьте заявку — архитектор свяжется с вами, чтобы обсудить задачу и предложить решение. Это бесплатно и ни к чему не обязывает.</p>
+
+          <div class="contact__details">
+            <div class="contact__detail" data-reveal>
+              <span class="l">Телефон</span>
+              <a href="tel:+70000000000">+7 (000) 000-00-00</a>
+            </div>
+            <div class="contact__detail" data-reveal>
+              <span class="l">Почта</span>
+              <a href="mailto:sk.technology56@mail.ru">sk.technology56@mail.ru</a>
+            </div>
+            <div class="contact__detail" data-reveal>
+              <span class="l">Telegram</span>
+              <a href="https://t.me/sk_tehnologiya" target="_blank" rel="noopener">@sk_tehnologiya</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="form" id="leadForm" novalidate data-reveal>
+          <div class="field">
+            <label for="name">Имя</label>
+            <input type="text" id="name" name="name" placeholder="Как к вам обращаться" autocomplete="name" required />
+            <span class="field__err">Пожалуйста, укажите имя</span>
+          </div>
+          <div class="field">
+            <label for="phone">Телефон</label>
+            <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel" required />
+            <span class="field__err">Укажите корректный телефон</span>
+          </div>
+          <div class="field">
+            <label for="type">Тип проекта</label>
+            <select id="type" name="type" required>
+              <option value="" disabled selected>Выберите формат</option>
+              <option>Терраса</option>
+              <option>Веранда</option>
+              <option>Беседка</option>
+              <option>Навес</option>
+              <option>Входная группа</option>
+              <option>Зона отдыха</option>
+              <option>Комплекс под ключ</option>
+              <option>Пока не определился</option>
+            </select>
+            <span class="field__err">Выберите тип проекта</span>
+          </div>
+          <div class="field">
+            <label for="comment">Комментарий</label>
+            <textarea id="comment" name="comment" rows="3" placeholder="Расскажите о задаче, участке или сроках (необязательно)"></textarea>
+            <span class="field__err"></span>
+          </div>
+          <div class="form__submit">
+            <button type="submit" class="btn btn--solid btn--lg btn--block">Отправить заявку <span class="arrow">→</span></button>
+          </div>
+          <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+          <p class="form__note">Нажимая «Отправить», вы соглашаетесь с <a href="policy.html" style="color:inherit;text-decoration:underline;text-underline-offset:2px">политикой обработки персональных данных</a>. Заявка моментально поступает нашему архитектору в Telegram.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 13. FOOTER ===================== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="brand">
+            <span class="brand__name">СК Технология</span>
+            <span class="brand__tag">Архитектура открытых пространств</span>
+          </div>
+          <p class="footer__about">Проектируем и строим премиальные террасы, веранды, беседки, навесы и зоны отдыха под ключ.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Навигация</h4>
+          <a href="#directions">Направления</a>
+          <a href="#materials">Материалы</a>
+          <a href="#projects">Проекты</a>
+          <a href="#process">Этапы работы</a>
+          <a href="#faq">Вопросы</a>
+        </div>
+        <div class="footer__col">
+          <h4>Контакты</h4>
+          <a href="tel:+70000000000">+7 (000) 000-00-00</a>
+          <a href="mailto:sk.technology56@mail.ru">sk.technology56@mail.ru</a>
+          <a href="https://t.me/sk_tehnologiya" target="_blank" rel="noopener">Telegram</a>
+          <a href="#contact">Оставить заявку</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="year">2026</span> ООО «СТРОЙТЕХНОЛОГИЯ» · ИНН 5636022520</span>
+        <a href="policy.html">Политика конфиденциальности</a>
+        <a href="#top">Наверх ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP + Lenis (CDN) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

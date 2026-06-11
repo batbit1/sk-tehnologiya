@@ -1,0 +1,12 @@
+# deps (sharp нужен только для optimize-images.mjs, ставится локально: npm i sharp)
+node_modules/
+
+# исходник видео (в деплой не нужен, держим как бэкап локально)
+hero-video/hero-source.mp4
+
+# дизайнерский скилл — не часть сайта
+skills/
+
+# системное / Vercel
+.DS_Store
+.vercel
